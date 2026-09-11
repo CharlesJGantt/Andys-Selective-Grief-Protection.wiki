@@ -15,3 +15,4 @@ These permissions do not permit separate redistribution, rehosting, repackaging,
 Promotional artwork is original AI-assisted concept artwork directed for this project and is not an in-game screenshot.
 
 Minecraft is a trademark of Microsoft Corporation. This project is not affiliated with, endorsed by, sponsored by, or associated with Microsoft or Mojang Studios.
+
